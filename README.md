@@ -4,11 +4,40 @@ I'm a student in Ontario looking for internships in software, embedded systems a
 
 ## Selected projects
 
-**TeachBack** · I built and launched a study app where students upload notes and teach a concept to an AI tutor. It asks follow-up questions to uncover gaps in their reasoning. About **1,000 unique users** tried it in the first month.
-
-**Arduino model car** · I wired an Arduino and an L293D motor driver to control two wheels. I used a timer so the car could respond to steering commands while the turn signals kept blinking.
-
-**Deep-UV LEDs** · I reanalyzed [published simulations](https://doi.org/10.37188/CJL.20240321) of three lens interfaces. Even when the chip emitted equal amounts of both polarizations, just **17.6%** of the light escaping the bonded lens was transverse magnetic. I co-authored an abstract accepted by the 2026 IEEE Photonics Benelux Symposium.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/danielzhang027/teachback-case-study"><img src="https://raw.githubusercontent.com/danielzhang027/teachback-case-study/main/preview.svg" width="100%" alt="Illustrative tutor follow-up about binary search"></a>
+<h3><a href="https://github.com/danielzhang027/teachback-case-study">TeachBack</a></h3>
+<em>Next.js · PostgreSQL</em>
+<p>I built a study app where students explain a concept to an AI tutor. About <strong>1,000 unique users</strong> tried it in its first month.</p>
+<a href="https://github.com/danielzhang027/teachback-case-study">Read the backend case study →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/danielzhang027/led-polarization"><img src="https://raw.githubusercontent.com/danielzhang027/led-polarization/main/preview.svg" width="100%" alt="At a 50% source share, TM is 17.6% of light escaping the bonded interface"></a>
+<h3><a href="https://github.com/danielzhang027/led-polarization">Deep-UV LEDs</a></h3>
+<em>Python · Photonics</em>
+<p>I reanalyzed <a href="https://doi.org/10.37188/CJL.20240321">published LED simulations</a> and co-authored an abstract accepted by the <strong>2026 IEEE Photonics Benelux Symposium</strong>.</p>
+<a href="https://github.com/danielzhang027/led-polarization">Reproduce the 17.6% result →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/danielzhang027/arduino-car-logic"><img src="https://raw.githubusercontent.com/danielzhang027/arduino-car-logic/main/preview.svg" width="100%" alt="Motor output stops at 400 milliseconds while the indicator is still on"></a>
+<h3><a href="https://github.com/danielzhang027/arduino-car-logic">Arduino model car</a></h3>
+<em>C++ · Embedded systems</em>
+<p>I wired a two-motor car and programmed its steering and lights. This desktop model shows how the car can stop while the indicators keep blinking.</p>
+<a href="https://github.com/danielzhang027/arduino-car-logic">See the controller and timing tests →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/danielzhang027/maze-search"><img src="https://raw.githubusercontent.com/danielzhang027/maze-search/main/preview.svg" width="100%" alt="Depth-first search takes 21 moves and breadth-first search takes 9"></a>
+<h3><a href="https://github.com/danielzhang027/maze-search">Maze search</a></h3>
+<em>Java · Algorithms</em>
+<p>Two searches take different routes through the same maze. This extension of a team project checks both algorithms on <strong>1,024 layouts</strong>.</p>
+<a href="https://github.com/danielzhang027/maze-search">Compare the two routes →</a>
+</td>
+</tr>
+</table>
 
 **[Agrowtech](https://www2.yrdsb.ca/students-unionville-hs-recognized-development-innovative-agricultural-tech-company)** · I researched obstacle sensors for our team's farm drone and helped design an app to display crop data. We reached the regional finals of Samsung Solve for Tomorrow.
 
